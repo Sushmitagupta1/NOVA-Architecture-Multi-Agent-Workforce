@@ -1,0 +1,36 @@
+id: client_intake_to_proposal
+name: Client Intake to Proposal
+description: Turn a new client inquiry into a structured brief, research pack, concept direction, and QA-reviewed proposal package.
+deliverables:
+  - project_brief
+  - research_pack
+  - concept_options
+  - qa_report
+  - proposal_draft
+steps:
+  - id: T1
+    agent: brief_program
+    title: Build project brief and program
+    depends_on: []
+    approval_required: false
+  - id: T2
+    agent: research_precedent
+    title: Research context and precedents
+    depends_on: [T1]
+    approval_required: false
+  - id: T3
+    agent: design_assistant
+    title: Draft concept options
+    depends_on: [T1, T2]
+    approval_required: false
+  - id: T4
+    agent: qa_compliance
+    title: QA review of package
+    depends_on: [T1, T2, T3]
+    approval_required: false
+  - id: T5
+    agent: studio_manager
+    title: Compile proposal package for human approval
+    depends_on: [T4]
+    approval_required: true
+    approval_reason: "Client-facing proposal requires architect review before sending."

@@ -1,0 +1,16 @@
+{
+  "title": "Small clinic concept + proposal",
+  "client": "Dr. Mehta",
+  "project_type": "Small healthcare clinic (ground floor)",
+  "location": "Ahmedabad, Gujarat (site details TBD)",
+  "description": "Client wants to convert a 180 sqm ground-floor shell into a small family clinic. Needs reception/waiting, 2 consult rooms, minor procedure room, pharmacy counter, staff area, accessible toilet, and storage. Wants a calm, clean, daylight-friendly look. Budget-sensitive. Target opening in 4 months. Need a proposal package and a preliminary concept with area schedule.",
+  "deliverables": ["project brief", "space program", "concept options", "QA report", "proposal draft"],
+  "constraints": [
+    "Total built-up area approx 180 sqm (confirm on survey)",
+    "Budget-sensitive; prefer durable low-maintenance materials",
+    "Must include accessible toilet and barrier-free access (architect to confirm local code)",
+    "4-month target opening"
+  ],
+  "attachments": [],
+  "approval_mode": "sensitive"
+}

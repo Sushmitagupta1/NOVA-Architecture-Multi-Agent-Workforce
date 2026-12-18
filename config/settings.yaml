@@ -1,0 +1,32 @@
+app:
+  name: "Architecture AI Workforce"
+  version: "0.1.0"
+  default_mode: "auto"   # auto | mock | ollama
+
+llm:
+  provider: "ollama"
+  base_url: "http://localhost:11434"
+  model: "llama3.2"
+  temperature: 0.2
+  timeout_seconds: 120
+
+orchestration:
+  max_retries: 1
+  step_timeout_seconds: 300
+  approval_mode: "sensitive"   # always | sensitive | never
+  stop_on_qa_fail: true
+
+policy:
+  human_approval_required_for:
+    - external_communication
+    - authority_submission
+    - contract_or_fee_commitment
+    - final_design_signoff
+    - code_compliance_signoff
+    - destructive_file_change
+    - revit_or_autocad_write
+  auto_allowed:
+    - drafting
+    - summarizing
+    - read_only_analysis
+    - checklist_generation

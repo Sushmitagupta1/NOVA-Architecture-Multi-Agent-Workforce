@@ -1,0 +1,30 @@
+id: concept_design_study
+name: Concept Design Study
+description: Produce 2-3 concept options with area schedule and comparison for architect review.
+deliverables:
+  - project_brief
+  - concept_options
+  - comparison_matrix
+  - qa_report
+steps:
+  - id: T1
+    agent: brief_program
+    title: Confirm brief and program
+    depends_on: []
+    approval_required: false
+  - id: T2
+    agent: research_precedent
+    title: Gather precedents and constraints
+    depends_on: [T1]
+    approval_required: false
+  - id: T3
+    agent: design_assistant
+    title: Generate concept options
+    depends_on: [T1, T2]
+    approval_required: false
+  - id: T4
+    agent: qa_compliance
+    title: QA review against brief
+    depends_on: [T1, T2, T3]
+    approval_required: true
+    approval_reason: "Concept direction requires architect sign-off before client presentation."

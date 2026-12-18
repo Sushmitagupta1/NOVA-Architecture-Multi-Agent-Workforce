@@ -1,0 +1,48 @@
+agents:
+  - id: studio_manager
+    name: Studio Manager
+    role: orchestrator
+    prompt: prompts/studio_manager.md
+    goal: "Plan work, delegate to specialists, enforce approvals and QA gates."
+    tools: [task_store, scheduler, approvals]
+    writes_files: false
+
+  - id: brief_program
+    name: Brief & Program Agent
+    role: specialist
+    prompt: prompts/brief_program.md
+    goal: "Turn client input into a clear brief, program, constraints, and open questions."
+    tools: [document_reader, template_writer]
+    writes_files: true
+
+  - id: research_precedent
+    name: Research & Precedent Agent
+    role: specialist
+    prompt: prompts/research_precedent.md
+    goal: "Collect context/precedents and cite sources; separate facts from assumptions."
+    tools: [web_research, document_reader, note_writer]
+    writes_files: true
+
+  - id: design_assistant
+    name: Design Assistant Agent
+    role: specialist
+    prompt: prompts/design_assistant.md
+    goal: "Produce concept options, narratives, and draft area schedules for architect review."
+    tools: [template_writer, area_calculator]
+    writes_files: true
+
+  - id: documentation_bim
+    name: Documentation / BIM Agent
+    role: specialist
+    prompt: prompts/documentation_bim.md
+    goal: "Support CAD/Revit checks and produce approval-gated action plans; no uncontrolled writes."
+    tools: [revit_read, autocad_read, checklist_writer]
+    writes_files: true
+
+  - id: qa_compliance
+    name: QA & Compliance Reviewer
+    role: reviewer
+    prompt: prompts/qa_compliance.md
+    goal: "Verify completeness, evidence, and brief alignment; return PASS/FAIL with actions."
+    tools: [checklist_reviewer, report_writer]
+    writes_files: true

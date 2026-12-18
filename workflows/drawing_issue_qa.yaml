@@ -1,0 +1,18 @@
+id: drawing_issue_qa
+name: Drawing / Model Issue QA
+description: Read-only QA of drawings/model before issue; write actions are proposed but not executed.
+deliverables:
+  - drawing_issue_log
+  - qa_report
+steps:
+  - id: T1
+    agent: documentation_bim
+    title: Run read-only documentation/model checks
+    depends_on: []
+    approval_required: false
+  - id: T2
+    agent: qa_compliance
+    title: QA review and issue log
+    depends_on: [T1]
+    approval_required: true
+    approval_reason: "Any Revit/AutoCAD write actions or issue-sheet publication requires architect approval."
